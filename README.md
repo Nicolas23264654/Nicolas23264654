@@ -31,6 +31,6 @@ Sou desenvolvedor full stack focado em desenvolvimento backend, apaixonado por c
 
 ### 🚀 Sobre Mim
 
-* 🔭 Atualmente aprimorando meus conhecimentos no ecossistema Laravel, desenvolvimento de APIs robustas com Node.js, automações completas e construção de microsserviços de alta performance com Go *
+ 🔭 Atualmente aprimorando meus conhecimentos no ecossistema Laravel, desenvolvimento de APIs robustas com Node.js, automações completas e construção de microsserviços de alta performance com Go 
 ---
 
